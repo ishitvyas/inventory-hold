@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="docker-compose.dcproj">
+    <Build />
+  </Project>
+  <Project Path="inventoryhold.client/inventoryhold.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="InventoryHold.Contracts/InventoryHold.Contracts.csproj" />
+  <Project Path="InventoryHold.Domain/InventoryHold.Domain.csproj" />
+  <Project Path="InventoryHold.Infrastructure/InventoryHold.Infrastructure.csproj" />
+  <Project Path="InventoryHold.Server/InventoryHold.Server.csproj" />
+  <Project Path="InventoryHold.UnitTests/InventoryHold.UnitTests.csproj" />
+</Solution>
